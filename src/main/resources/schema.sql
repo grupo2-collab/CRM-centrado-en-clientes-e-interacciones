@@ -1,0 +1,29 @@
+CREATE TABLE IF NOT EXISTS CANAL (
+    idCanal INTEGER AUTO_INCREMENT PRIMARY KEY,
+    canNombre VARCHAR(255) NOT NULL UNIQUE,
+    canDescripcion VARCHAR(255)
+);
+
+CREATE TABLE IF NOT EXISTS PERSONA (
+    idPersona INTEGER AUTO_INCREMENT PRIMARY KEY,
+    perEstado VARCHAR(50) NOT NULL,
+    perDNI VARCHAR(8) NOT NULL,
+    perNombre VARCHAR(255) NOT NULL,
+    perApellido VARCHAR(255) NOT NULL,
+    perTelefono VARCHAR(20),
+    perEmail VARCHAR(255),
+    perDireccion VARCHAR(255),
+    perCanalNombre VARCHAR(255),
+    perCanalInicialFK INTEGER,
+    FOREIGN KEY (perCanalInicialFK) REFERENCES CANAL(idCanal)
+);
+
+CREATE TABLE IF NOT EXISTS INTERACCION (
+    idInteraccion INTEGER AUTO_INCREMENT PRIMARY KEY,
+    intFecha DATE NOT NULL,
+    intDescripcion VARCHAR(1000) NOT NULL,
+    idPersonaFK INTEGER NOT NULL,
+    idCanalFK INTEGER NOT NULL,
+    FOREIGN KEY (idPersonaFK) REFERENCES PERSONA(idPersona),
+    FOREIGN KEY (idCanalFK) REFERENCES CANAL(idCanal)
+);

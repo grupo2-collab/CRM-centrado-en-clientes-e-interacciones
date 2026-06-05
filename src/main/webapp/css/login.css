@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(rgba(75, 160, 157, 0.6), rgba(157, 57, 97, 0.6)), url("/img/Fondo.png") center/cover no-repeat;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: static;
+    overflow: visible;
+}
+
+main.login-wrapper, .login-wrapper {
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-left: 0;
+    gap: 0;
+    align-items: stretch;
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo-container {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.logo-container img {
+    width: 60px;
+    height: auto;
+    display: inline-block;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.form-group {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 0;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    color: #040101;
+    font-weight: 400;
+    margin-bottom: 0;
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.input-contenedor {
+    width: 100%;
+}
+
+.input-contenedor input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(184, 166, 166, 0.1);
+    color: rgb(55, 7, 7);
+    outline: none;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.input-contenedor input::placeholder {
+    color: #373535;
+    opacity: 1;
+}
+
+.input-contenedor input:focus {
+    background: rgba(184, 166, 166, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.footer {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.restricted-text {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: rgb(165, 43, 80);
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s ease;
+    display: block;
+    box-sizing: border-box;
+}
+
+.btn-submit:hover {
+    background: #20893b;
+    transform: translateY(-2px);
+}
+
+.mensaje-error {
+    color: #ff6b6b;
+    font-size: 0.85rem;
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 8px;
+    background: rgba(255, 0, 0, 0.1);
+    border-radius: 8px;
+}
